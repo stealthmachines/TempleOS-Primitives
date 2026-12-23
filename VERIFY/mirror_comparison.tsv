@@ -1,0 +1,515 @@
+# file on the earlier main (from a GitHub mirror)	the same file on T: (this ISO)	result	detail
+01-Boot-Early-Bring-Up/BIOS-Bootloader-Path/0000Kernel.BIN.C	/0000Boot/0000Kernel.BIN.C	differs	same text; the binary part after the text's 0 byte (sprites) differs: 189760 bytes here, 189759 there
+01-Boot-Early-Bring-Up/Early-CPU-Init/KStart16.HC	/Kernel/KStart16.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+01-Boot-Early-Bring-Up/Early-CPU-Init/KStart32.HC	/Kernel/KStart32.HC.Z	identical	
+01-Boot-Early-Bring-Up/Early-CPU-Init/KStart64.HC	/Kernel/KStart64.HC.Z	identical	
+01-Boot-Early-Bring-Up/IDT-Exception-Handlers/KExcept.HC	/Kernel/KExcept.HC.Z	identical	
+01-Boot-Early-Bring-Up/System-Init-Startup/HomeKeyPlugIns.HC	/HomeKeyPlugIns.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+01-Boot-Early-Bring-Up/System-Init-Startup/HomeLocalize.HC	/HomeLocalize.HC.Z	identical	
+01-Boot-Early-Bring-Up/System-Init-Startup/HomeSys.HC	/HomeSys.HC.Z	identical	
+01-Boot-Early-Bring-Up/System-Init-Startup/HomeWrappers.HC	/HomeWrappers.HC.Z	identical	
+01-Boot-Early-Bring-Up/System-Init-Startup/MakeHome.HC	/MakeHome.HC.Z	identical	
+01-Boot-Early-Bring-Up/System-Init-Startup/Once.HC	/Once.HC.Z	identical	
+01-Boot-Early-Bring-Up/System-Init-Startup/StartOS.HC	/StartOS.HC.Z	identical	
+01-Boot-Early-Bring-Up/Timer-RTC-Init/KDate.HC	/Kernel/KDate.HC.Z	identical	
+01-Boot-Early-Bring-Up/Timer-RTC-Init/KInts.HC	/Kernel/KInts.HC.Z	identical	
+02-Kernel-Core/Panic-Assert/KDbg.HC	/Kernel/KDbg.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+02-Kernel-Core/Panic-Assert/KUtils.HC	/Kernel/KUtils.HC.Z	identical	
+02-Kernel-Core/Scheduler/Job.HC	/Kernel/Job.HC.Z	identical	
+02-Kernel-Core/Scheduler/MultiProc.HC	/Kernel/MultiProc.HC.Z	identical	
+02-Kernel-Core/Scheduler/Sched.HC	/Kernel/Sched.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+02-Kernel-Core/Syscall-Trap-Boundary/FunSeg.HC	/Kernel/FunSeg.HC.Z	identical	
+02-Kernel-Core/Syscall-Trap-Boundary/KLoad.HC	/Kernel/KLoad.HC.Z	identical	
+02-Kernel-Core/Syscall-Trap-Boundary/KMain.HC	/Kernel/KMain.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+02-Kernel-Core/Task-Thread-Structures/KDataTypes.HC	/Kernel/KDataTypes.HC.Z	identical	
+02-Kernel-Core/Task-Thread-Structures/KTask.HC	/Kernel/KTask.HC.Z	identical	
+02-Kernel-Core/Task-Thread-Structures/KernelA.HH	/Kernel/KernelA.HH.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+02-Kernel-Core/Task-Thread-Structures/KernelB.HH	/Kernel/KernelB.HH.Z	identical	
+02-Kernel-Core/Task-Thread-Structures/KernelC.HH	/Kernel/KernelC.HH.Z	identical	
+03-Memory-System/Heap-Allocators/AMem.HC	/Adam/AMem.HC.Z	identical	
+03-Memory-System/Heap-Allocators/BlkPool.HC	/Kernel/Mem/BlkPool.HC.Z	identical	
+03-Memory-System/Heap-Allocators/HeapCtrl.HC	/Kernel/Mem/HeapCtrl.HC.Z	identical	
+03-Memory-System/Heap-Allocators/MAllocFree.HC	/Kernel/Mem/MAllocFree.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+03-Memory-System/Memory-Debug-Hooks/MakeMem.HC	/Kernel/Mem/MakeMem.HC.Z	identical	
+03-Memory-System/Physical-Page-Allocator/MemPag.HC	/Kernel/Mem/MemPag.HC.Z	identical	
+03-Memory-System/Physical-Page-Allocator/MemPhysical.HC	/Kernel/Mem/MemPhysical.HC.Z	identical	
+03-Memory-System/VM-Mapping/PageTables.HC	/Kernel/Mem/PageTables.HC.Z	identical	
+04-Hardware-Abstraction-Drivers/Block-Disk-IO/DskATA.HC	/Kernel/BlkDev/DskATA.HC.Z	identical	
+04-Hardware-Abstraction-Drivers/Block-Disk-IO/DskATAId.HC	/Kernel/BlkDev/DskATAId.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+04-Hardware-Abstraction-Drivers/Block-Disk-IO/DskBlk.HC	/Kernel/BlkDev/DskBlk.HC.Z	identical	
+04-Hardware-Abstraction-Drivers/Block-Disk-IO/DskCache.HC	/Kernel/BlkDev/DskCache.HC.Z	identical	
+04-Hardware-Abstraction-Drivers/Console-Primitives/Message.HC	/Kernel/SerialDev/Message.HC.Z	identical	
+04-Hardware-Abstraction-Drivers/Filesystem-Driver/FileSysFAT.HC	/Kernel/BlkDev/FileSysFAT.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+04-Hardware-Abstraction-Drivers/Filesystem-Driver/FileSysISO.HC		no file of this name on T:	
+04-Hardware-Abstraction-Drivers/Filesystem-Driver/FileSysRedSea.HC	/Kernel/BlkDev/FileSysRedSea.HC.Z	identical	
+04-Hardware-Abstraction-Drivers/Keyboard-Input/AMouse.HC	/Adam/AMouse.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 948 bytes here, 947 there
+04-Hardware-Abstraction-Drivers/Keyboard-Input/Keyboard.HC	/Kernel/SerialDev/Keyboard.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+04-Hardware-Abstraction-Drivers/Keyboard-Input/Mouse.HC	/Kernel/SerialDev/Mouse.HC.Z	identical	
+04-Hardware-Abstraction-Drivers/Serial-IO/PCIBIOS.HC	/Kernel/PCIBIOS.HC.Z	identical	
+05-Filesystem-Program-Loading/Executable-Loader/KLoad.HC	/Kernel/KLoad.HC.Z	identical	
+05-Filesystem-Program-Loading/Module-Load-Unload/DskAddDev.HC	/Kernel/BlkDev/DskAddDev.HC.Z	identical	
+05-Filesystem-Program-Loading/Module-Load-Unload/DskDrv.HC	/Kernel/BlkDev/DskDrv.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+05-Filesystem-Program-Loading/VFS-Path-Ops/DskDirA.HC	/Kernel/BlkDev/DskDirA.HC.Z	identical	
+05-Filesystem-Program-Loading/VFS-Path-Ops/DskDirB.HC	/Kernel/BlkDev/DskDirB.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+05-Filesystem-Program-Loading/VFS-Path-Ops/DskDirContext.HC	/Kernel/BlkDev/DskDirContext.HC.Z	identical	
+05-Filesystem-Program-Loading/VFS-Path-Ops/DskFile.HC	/Kernel/BlkDev/DskFile.HC.Z	identical	
+05-Filesystem-Program-Loading/VFS-Path-Ops/DskFind.HC	/Kernel/BlkDev/DskFind.HC.Z	identical	
+05-Filesystem-Program-Loading/VFS-Path-Ops/DskStrA.HC	/Kernel/BlkDev/DskStrA.HC.Z	identical	
+05-Filesystem-Program-Loading/VFS-Path-Ops/DskStrB.HC	/Kernel/BlkDev/DskStrB.HC.Z	identical	
+06-Compiler-Toolchain/Assembler-Linker/Asm.HC	/Compiler/Asm.HC.Z	identical	
+06-Compiler-Toolchain/Assembler-Linker/AsmInit.HC	/Compiler/AsmInit.HC.Z	identical	
+06-Compiler-Toolchain/Assembler-Linker/AsmLib.HC	/Compiler/AsmLib.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+06-Compiler-Toolchain/Assembler-Linker/AsmResolve.HC	/Compiler/AsmResolve.HC.Z	identical	
+06-Compiler-Toolchain/Assembler-Linker/UAsm.HC	/Compiler/UAsm.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+06-Compiler-Toolchain/Build-Driver/CInit.HC	/Compiler/CInit.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+06-Compiler-Toolchain/Build-Driver/Compiler.PRJ	/Compiler/Compiler.PRJ.Z	identical	
+06-Compiler-Toolchain/Build-Driver/Kernel.PRJ	/Kernel/Kernel.PRJ.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+06-Compiler-Toolchain/Build-Driver/Templates.HC	/Compiler/Templates.HC.Z	identical	
+06-Compiler-Toolchain/Build-Driver/Linux-CrossCompile/GodPassage		no file of this name on T:	
+06-Compiler-Toolchain/Build-Driver/Linux-CrossCompile/GodWords		no file of this name on T:	
+06-Compiler-Toolchain/Build-Driver/Linux-CrossCompile/GodWords100		no file of this name on T:	
+06-Compiler-Toolchain/Build-Driver/Linux-CrossCompile/TOSZ	/Downloads/Linux/TOSZ	differs	same text; the binary part after the text's 0 byte (sprites) differs: 29280 bytes here, 26896 there
+06-Compiler-Toolchain/Build-Driver/Linux-CrossCompile/TOSZ.CPP	/Downloads/Linux/TOSZ.CPP	differs	content differs: 27948 bytes here, 22921 there
+06-Compiler-Toolchain/Build-Driver/Linux-CrossCompile/gw	/Downloads/Linux/gw	identical	
+06-Compiler-Toolchain/Build-Driver/Linux-CrossCompile/make_tosz	/Downloads/Linux/make_tosz	differs	content differs: 75 bytes here, 77 there
+06-Compiler-Toolchain/Code-Gen-Backend/BackA.HC	/Compiler/BackA.HC.Z	identical	
+06-Compiler-Toolchain/Code-Gen-Backend/BackB.HC	/Compiler/BackB.HC.Z	identical	
+06-Compiler-Toolchain/Code-Gen-Backend/BackC.HC	/Compiler/BackC.HC.Z	identical	
+06-Compiler-Toolchain/Code-Gen-Backend/BackFA.HC	/Compiler/BackFA.HC.Z	identical	
+06-Compiler-Toolchain/Code-Gen-Backend/BackFB.HC	/Compiler/BackFB.HC.Z	identical	
+06-Compiler-Toolchain/Code-Gen-Backend/BackLib.HC	/Compiler/BackLib.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+06-Compiler-Toolchain/Code-Gen-Backend/OptLib.HC	/Compiler/OptLib.HC.Z	identical	
+06-Compiler-Toolchain/Code-Gen-Backend/OptPass012.HC	/Compiler/OptPass012.HC.Z	identical	
+06-Compiler-Toolchain/Code-Gen-Backend/OptPass3.HC	/Compiler/OptPass3.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+06-Compiler-Toolchain/Code-Gen-Backend/OptPass4.HC	/Compiler/OptPass4.HC.Z	identical	
+06-Compiler-Toolchain/Code-Gen-Backend/OptPass5.HC	/Compiler/OptPass5.HC.Z	identical	
+06-Compiler-Toolchain/Code-Gen-Backend/OptPass6.HC	/Compiler/OptPass6.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+06-Compiler-Toolchain/Code-Gen-Backend/OptPass789A.HC	/Compiler/OptPass789A.HC.Z	identical	
+06-Compiler-Toolchain/Frontend-Parser-AST/CompilerA.HH	/Compiler/CompilerA.HH.Z	identical	
+06-Compiler-Toolchain/Frontend-Parser-AST/Lex.HC	/Compiler/Lex.HC.Z	identical	
+06-Compiler-Toolchain/Frontend-Parser-AST/LexLib.HC	/Compiler/LexLib.HC.Z	identical	
+06-Compiler-Toolchain/Frontend-Parser-AST/PrsExp.HC	/Compiler/PrsExp.HC.Z	identical	
+06-Compiler-Toolchain/Frontend-Parser-AST/PrsLib.HC	/Compiler/PrsLib.HC.Z	identical	
+06-Compiler-Toolchain/Frontend-Parser-AST/PrsStmt.HC	/Compiler/PrsStmt.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+06-Compiler-Toolchain/Frontend-Parser-AST/PrsVar.HC	/Compiler/PrsVar.HC.Z	identical	
+06-Compiler-Toolchain/Type-Checker-Semantic-Analysis/CExcept.HC	/Compiler/CExcept.HC.Z	identical	
+06-Compiler-Toolchain/Type-Checker-Semantic-Analysis/CExts.HC	/Compiler/CExts.HC.Z	identical	
+06-Compiler-Toolchain/Type-Checker-Semantic-Analysis/CHash.HC	/Compiler/CHash.HC.Z	identical	
+06-Compiler-Toolchain/Type-Checker-Semantic-Analysis/CMain.HC	/Compiler/CMain.HC.Z	identical	
+06-Compiler-Toolchain/Type-Checker-Semantic-Analysis/CMisc.HC	/Compiler/CMisc.HC.Z	identical	
+06-Compiler-Toolchain/Type-Checker-Semantic-Analysis/CompilerB.HH	/Compiler/CompilerB.HH.Z	identical	
+07-Disassembly-Decompilation/C-Like-Pretty-Printer/BackLib.HC	/Compiler/BackLib.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+07-Disassembly-Decompilation/CFG-Reconstruction/AsmResolve.HC	/Compiler/AsmResolve.HC.Z	identical	
+07-Disassembly-Decompilation/Debug-Format-Readers/AsmLib.HC	/Compiler/AsmLib.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+07-Disassembly-Decompilation/Instruction-Decoder/OpCodes.DD	/Compiler/OpCodes.DD.Z	identical	
+07-Disassembly-Decompilation/Instruction-Decoder/UAsm.HC	/Compiler/UAsm.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+07-Disassembly-Decompilation/Symbol-Aware-Inspection/Asm.HC	/Compiler/Asm.HC.Z	identical	
+07-Disassembly-Decompilation/Symbol-Aware-Inspection/KDbg.HC	/Kernel/KDbg.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+08-Language-Runtime-StdLib/IO-File-APIs/Compress.HC	/Kernel/Compress.HC.Z	identical	
+08-Language-Runtime-StdLib/IO-File-APIs/KExts.HC	/Kernel/KExts.HC.Z	identical	
+08-Language-Runtime-StdLib/IO-File-APIs/KGlbls.HC	/Kernel/KGlbls.HC.Z	identical	
+08-Language-Runtime-StdLib/Math-Runtime/AMath.HC	/Adam/AMath.HC.Z	identical	
+08-Language-Runtime-StdLib/Math-Runtime/AMathODE.HC	/Adam/AMathODE.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+08-Language-Runtime-StdLib/Math-Runtime/KMathA.HC	/Kernel/KMathA.HC.Z	identical	
+08-Language-Runtime-StdLib/Math-Runtime/KMathB.HC	/Kernel/KMathB.HC.Z	identical	
+08-Language-Runtime-StdLib/Reflection-Utilities/KDataTypes.HC	/Kernel/KDataTypes.HC.Z	identical	
+08-Language-Runtime-StdLib/Reflection-Utilities/KDefine.HC	/Kernel/KDefine.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+08-Language-Runtime-StdLib/Reflection-Utilities/KHashA.HC	/Kernel/KHashA.HC.Z	identical	
+08-Language-Runtime-StdLib/Reflection-Utilities/KHashB.HC	/Kernel/KHashB.HC.Z	identical	
+08-Language-Runtime-StdLib/String-Memory-Primitives/QSort.HC	/Kernel/QSort.HC.Z	identical	
+08-Language-Runtime-StdLib/String-Memory-Primitives/StrA.HC	/Kernel/StrA.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+08-Language-Runtime-StdLib/String-Memory-Primitives/StrB.HC	/Kernel/StrB.HC.Z	identical	
+08-Language-Runtime-StdLib/String-Memory-Primitives/StrPrint.HC	/Kernel/StrPrint.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+08-Language-Runtime-StdLib/String-Memory-Primitives/StrScan.HC	/Kernel/StrScan.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/AutoComplete/ACDefs.DATA	/Adam/AutoComplete/ACDefs.DATA.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 26381073 bytes here, 26124337 there
+09-Shell-REPL-Operator-Tools/AutoComplete/ACDictGen.HC	/Adam/AutoComplete/ACDictGen.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/AutoComplete/ACFill.HC	/Adam/AutoComplete/ACFill.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/AutoComplete/ACInit.HC	/Adam/AutoComplete/ACInit.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/AutoComplete/ACTask.HC	/Adam/AutoComplete/ACTask.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/AutoComplete/ACWords.DATA	/Adam/AutoComplete/ACWords.DATA.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 1253930 bytes here, 1238691 there
+09-Shell-REPL-Operator-Tools/AutoComplete/MakeAC.HC	/Adam/AutoComplete/MakeAC.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/Built-In-Diagnostics/AExts.HC	/Adam/AExts.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/Built-In-Diagnostics/CPURep.HC	/Adam/CPURep.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/Built-In-Diagnostics/DevInfo.HC	/Adam/DevInfo.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/Command-Parser-REPL/ADbg.HC	/Adam/ADbg.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/Command-Parser-REPL/ADefine.HC	/Adam/ADefine.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/Command-Parser-REPL/MakeAdam.HC	/Adam/MakeAdam.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/Command-Parser-REPL/Training.HC	/Adam/Training.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/Oracle-God-System/GodBible.HC	/Adam/God/GodBible.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/Oracle-God-System/GodDoodle.HC	/Adam/God/GodDoodle.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/Oracle-God-System/GodExt.HC	/Adam/God/GodExt.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/Oracle-God-System/GodPassage.DATA		no file of this name on T:	
+09-Shell-REPL-Operator-Tools/Oracle-God-System/GodSong.HC	/Adam/God/GodSong.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/Oracle-God-System/GodWords.DATA		no file of this name on T:	
+09-Shell-REPL-Operator-Tools/Oracle-God-System/GodWords100.DATA		no file of this name on T:	
+09-Shell-REPL-Operator-Tools/Oracle-God-System/HSNotes.DD	/Adam/God/HSNotes.DD.Z	identical	
+09-Shell-REPL-Operator-Tools/Oracle-God-System/HolySpirit.HC	/Adam/God/HolySpirit.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/Oracle-God-System/MakeGod.HC	/Adam/God/MakeGod.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/Oracle-God-System/Vocab.DD	/Adam/God/Vocab.DD.Z	identical	
+09-Shell-REPL-Operator-Tools/Script-Execution-Engine/AHash.HC	/Adam/AHash.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/Script-Execution-Engine/EdLite.HC	/Kernel/EdLite.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/Script-Execution-Engine/Host.HC	/Adam/Host.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/Script-Execution-Engine/InFile.HC	/Adam/InFile.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/ARegistry.HC	/Adam/ARegistry.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/TaskRep.HC	/Adam/TaskRep.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/System-Inspection/TaskSettings.HC	/Adam/TaskSettings.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Boot/BootDVD.HC	/Adam/Opt/Boot/BootDVD.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Boot/BootDVDIns.HC	/Adam/Opt/Boot/BootDVDIns.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Boot/BootHD.HC	/Adam/Opt/Boot/BootHD.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Boot/BootHDIns.HC	/Adam/Opt/Boot/BootHDIns.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Boot/BootMHD.HC	/Adam/Opt/Boot/BootMHD.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Boot/BootMHD2.HC	/Adam/Opt/Boot/BootMHD2.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Boot/BootMHDIns.HC	/Adam/Opt/Boot/BootMHDIns.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Boot/BootRAM.HC	/Adam/Opt/Boot/BootRAM.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Boot/DskISO9660.HC		no file of this name on T:	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Boot/DskISORedSea.HC	/Adam/Opt/Boot/DskISORedSea.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Boot/MakeBoot.HC	/Adam/Opt/Boot/MakeBoot.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/Diff.HC	/Adam/Opt/Utils/Diff.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/DocUtils.HC	/Adam/Opt/Utils/DocUtils.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/FileBMP.HC		no file of this name on T:	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/Find.HC	/Adam/Opt/Utils/Find.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/HeapLog.HC	/Adam/Opt/Utils/HeapLog.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/LineRep.HC	/Adam/Opt/Utils/LineRep.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/LinkChk.HC	/Adam/Opt/Utils/LinkChk.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/MakeUtils.HC	/Adam/Opt/Utils/MakeUtils.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/MemRep.HC	/Adam/Opt/Utils/MemRep.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/Merge.HC	/Adam/Opt/Utils/Merge.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/Profiler.HC	/Adam/Opt/Utils/Profiler.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/StrUtils.HC	/Adam/Opt/Utils/StrUtils.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/TOS.HC	/Adam/Opt/Utils/TOS.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/ToDolDoc.HC	/Adam/Opt/Utils/ToDolDoc.HC.Z	identical	
+09-Shell-REPL-Operator-Tools/System-Inspection/Opt-Utils/ToTXT.HC	/Adam/Opt/Utils/ToTXT.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Font-Rendering/DocBin.HC	/Adam/DolDoc/DocBin.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocChar.HC	/Adam/DolDoc/DocChar.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocClipBoard.HC	/Adam/DolDoc/DocClipBoard.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocCodeTools.HC	/Adam/DolDoc/DocCodeTools.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Font-Rendering/DocDblBuf.HC	/Adam/DolDoc/DocDblBuf.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocEd.HC	/Adam/DolDoc/DocEd.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Font-Rendering/DocExt.HC	/Adam/DolDoc/DocExt.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocFile.HC	/Adam/DolDoc/DocFile.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocFind.HC	/Adam/DolDoc/DocFind.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocForm.HC	/Adam/DolDoc/DocForm.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocGet.HC	/Adam/DolDoc/DocGet.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocGr.HC	/Adam/DolDoc/DocGr.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Font-Rendering/DocHighlight.HC	/Adam/DolDoc/DocHighlight.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocInit.HC	/Adam/DolDoc/DocInit.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocLink.HC	/Adam/DolDoc/DocLink.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocMacro.HC	/Adam/DolDoc/DocMacro.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocNew.HC	/Adam/DolDoc/DocNew.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocPlain.HC	/Adam/DolDoc/DocPlain.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocPopUp.HC	/Adam/DolDoc/DocPopUp.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocPutKey.HC	/Adam/DolDoc/DocPutKey.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Font-Rendering/DocPutS.HC	/Adam/DolDoc/DocPutS.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocRecalc.HC	/Adam/DolDoc/DocRecalc.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Font-Rendering/DocRecalcLib.HC	/Adam/DolDoc/DocRecalcLib.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocRun.HC	/Adam/DolDoc/DocRun.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocTerm.HC	/Adam/DolDoc/DocTerm.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Font-Rendering/DocTree.HC	/Adam/DolDoc/DocTree.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/DocWidgetWiz.HC	/Adam/DolDoc/DocWidgetWiz.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Font-Rendering/FontCyrillic.HC	/Kernel/FontCyrillic.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/FontStd.HC	/Kernel/FontStd.HC.Z	identical	
+10-Graphics-UI-Stack/Font-Rendering/MakeDoc.HC	/Adam/DolDoc/MakeDoc.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Framebuffer-Primitives/Gr.HH	/Adam/Gr/Gr.HH.Z	identical	
+10-Graphics-UI-Stack/Framebuffer-Primitives/GrAsm.HC	/Adam/Gr/GrAsm.HC.Z	identical	
+10-Graphics-UI-Stack/Framebuffer-Primitives/GrBitMap.HC	/Adam/Gr/GrBitMap.HC.Z	identical	
+10-Graphics-UI-Stack/Framebuffer-Primitives/GrPalette.HC	/Adam/Gr/GrPalette.HC.Z	identical	
+10-Graphics-UI-Stack/Framebuffer-Primitives/GrPrimatives.HC	/Adam/Gr/GrPrimatives.HC.Z	identical	
+10-Graphics-UI-Stack/Framebuffer-Primitives/GrScrn.HC	/Adam/Gr/GrScrn.HC.Z	identical	
+10-Graphics-UI-Stack/Framebuffer-Primitives/WallPaper.HC	/Adam/WallPaper.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Sound-Music-System/ASnd.HC	/Adam/ASnd.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Sound-Music-System/MakeSnd.HC		no file of this name on T:	
+10-Graphics-UI-Stack/Sound-Music-System/SndEffects.HC		no file of this name on T:	
+10-Graphics-UI-Stack/Sound-Music-System/SndFile.HC		no file of this name on T:	
+10-Graphics-UI-Stack/Sound-Music-System/SndMath.HC		no file of this name on T:	
+10-Graphics-UI-Stack/Sound-Music-System/SndMusic.HC		no file of this name on T:	
+10-Graphics-UI-Stack/UI-Widgets/CtrlsA.HC	/Adam/Ctrls/CtrlsA.HC.Z	identical	
+10-Graphics-UI-Stack/UI-Widgets/CtrlsBttn.HC	/Adam/Ctrls/CtrlsBttn.HC.Z	identical	
+10-Graphics-UI-Stack/UI-Widgets/CtrlsSlider.HC	/Adam/Ctrls/CtrlsSlider.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/UI-Widgets/GrComposites.HC	/Adam/Gr/GrComposites.HC.Z	identical	
+10-Graphics-UI-Stack/UI-Widgets/GrMV.HC		no file of this name on T:	
+10-Graphics-UI-Stack/UI-Widgets/Menu.HC	/Adam/Menu.HC.Z	identical	
+10-Graphics-UI-Stack/UI-Widgets/SpriteEd.HC	/Adam/Gr/SpriteEd.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Windowing-Event-Loop/Display.HC	/Kernel/Display.HC.Z	identical	
+10-Graphics-UI-Stack/Windowing-Event-Loop/GrInitA.HC	/Adam/Gr/GrInitA.HC.Z	identical	
+10-Graphics-UI-Stack/Windowing-Event-Loop/GrInitB.HC	/Adam/Gr/GrInitB.HC.Z	identical	
+10-Graphics-UI-Stack/Windowing-Event-Loop/Win.HC	/Adam/Win.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+10-Graphics-UI-Stack/Windowing-Event-Loop/WinMgr.HC	/Adam/WinMgr.HC.Z	identical	
+11-Build-Test-Recovery/Crash-Dump/ChkDsk.HC		no file of this name on T:	
+11-Build-Test-Recovery/Crash-Dump/KDbg.HC	/Kernel/KDbg.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+11-Build-Test-Recovery/Rebuild-Bootstrap/Compiler.PRJ	/Compiler/Compiler.PRJ.Z	identical	
+11-Build-Test-Recovery/Rebuild-Bootstrap/Kernel.PRJ	/Kernel/Kernel.PRJ.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+11-Build-Test-Recovery/Rebuild-Bootstrap/MakeAdam.HC	/Adam/MakeAdam.HC.Z	identical	
+11-Build-Test-Recovery/Rebuild-Bootstrap/Misc/Bible.TXT	/Misc/Bible.TXT.Z	identical	
+11-Build-Test-Recovery/Rebuild-Bootstrap/Misc/DoDistro.HC	/Misc/DoDistro.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+11-Build-Test-Recovery/Rebuild-Bootstrap/Misc/OSInstall.HC	/Misc/OSInstall.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+11-Build-Test-Recovery/Rebuild-Bootstrap/Misc/OSTestSuite.HC	/Misc/OSTestSuite.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+11-Build-Test-Recovery/Rebuild-Bootstrap/Misc/PCIDevices.DD	/Misc/PCIDevices.DD.Z	identical	
+11-Build-Test-Recovery/Self-Test-Harnesses/DskChk.HC	/Adam/ABlkDev/DskChk.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+12-Security-Hardening/Boot-Chain-Integrity/KMain.HC	/Kernel/KMain.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+12-Security-Hardening/Boot-Chain-Integrity/KStart64.HC	/Kernel/KStart64.HC.Z	identical	
+12-Security-Hardening/Entropy-RNG/KMisc.HC	/Kernel/KMisc.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+12-Security-Hardening/Privilege-Boundary-Checks/KCfg.HC	/Kernel/KCfg.HC.Z	identical	
+12-Security-Hardening/Reproducible-Build/Kernel.MAP	/Kernel/Kernel.MAP.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 228871 bytes here, 228778 there
+13-Applications/Budget/Accts.DD	/Apps/Budget/Accts.DD.Z	identical	
+13-Applications/Budget/BgtAccts.HC	/Apps/Budget/BgtAccts.HC.Z	identical	
+13-Applications/Budget/BgtEntry.HC	/Apps/Budget/BgtEntry.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/Budget/BgtFile.HC	/Apps/Budget/BgtFile.HC.Z	identical	
+13-Applications/Budget/BgtMain.HC	/Apps/Budget/BgtMain.HC.Z	identical	
+13-Applications/Budget/BgtStrs.HC	/Apps/Budget/BgtStrs.HC.Z	identical	
+13-Applications/Budget/BgtTemplate.HC	/Apps/Budget/BgtTemplate.HC.Z	identical	
+13-Applications/Budget/Budget.HC	/Apps/Budget/Budget.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/Budget/Install.HC	/Apps/Budget/Install.HC.Z	identical	
+13-Applications/Budget/Load.HC	/Apps/Budget/Load.HC.Z	identical	
+13-Applications/Budget/Run.HC	/Apps/Budget/Run.HC.Z	identical	
+13-Applications/GrModels/BallGen.HC	/Apps/GrModels/BallGen.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/GrModels/Load.HC	/Apps/GrModels/Load.HC.Z	identical	
+13-Applications/GrModels/ManGen.HC	/Apps/GrModels/ManGen.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/GrModels/Models.HC	/Apps/GrModels/Models.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/GrModels/Run.HC	/Apps/GrModels/Run.HC.Z	identical	
+13-Applications/KeepAway/KeepAway.HC	/Apps/KeepAway/KeepAway.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 107079 bytes here, 106267 there
+13-Applications/KeepAway/Load.HC	/Apps/KeepAway/Load.HC.Z	identical	
+13-Applications/KeepAway/Run.HC	/Apps/KeepAway/Run.HC.Z	identical	
+13-Applications/Logic/Load.HC	/Apps/Logic/Load.HC.Z	identical	
+13-Applications/Logic/Logic.HC	/Apps/Logic/Logic.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 22696 bytes here, 22695 there
+13-Applications/Logic/Run.HC	/Apps/Logic/Run.HC.Z	identical	
+13-Applications/Psalmody/Help.DD	/Apps/Psalmody/Help.DD.Z	identical	
+13-Applications/Psalmody/Install.HC	/Apps/Psalmody/Install.HC.Z	identical	
+13-Applications/Psalmody/JukeBox.HC	/Apps/Psalmody/JukeBox.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/Psalmody/JukePuppet.HC	/Apps/Psalmody/JukePuppet.HC.Z	identical	
+13-Applications/Psalmody/Load.HC	/Apps/Psalmody/Load.HC.Z	identical	
+13-Applications/Psalmody/Psalmody.HC	/Apps/Psalmody/Psalmody.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/Psalmody/PsalmodyCtrls.HC	/Apps/Psalmody/PsalmodyCtrls.HC.Z	identical	
+13-Applications/Psalmody/PsalmodyDraw.HC	/Apps/Psalmody/PsalmodyDraw.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 11932 bytes here, 11920 there
+13-Applications/Psalmody/PsalmodyFile.HC	/Apps/Psalmody/PsalmodyFile.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/Psalmody/PsalmodyMain.HC	/Apps/Psalmody/PsalmodyMain.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/Psalmody/Run.HC	/Apps/Psalmody/Run.HC.Z	identical	
+13-Applications/Span/Install.HC	/Apps/Span/Install.HC.Z	identical	
+13-Applications/Span/Load.HC	/Apps/Span/Load.HC.Z	identical	
+13-Applications/Span/Run.HC	/Apps/Span/Run.HC.Z	identical	
+13-Applications/Span/Span.HH	/Apps/Span/Span.HH.Z	identical	
+13-Applications/Span/SpanBridge.HC	/Apps/Span/SpanBridge.HC.Z	identical	
+13-Applications/Span/SpanDerive.HC	/Apps/Span/SpanDerive.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/Span/SpanMain.HC	/Apps/Span/SpanMain.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/Span/SpanNew.HC	/Apps/Span/SpanNew.HC.Z	identical	
+13-Applications/Strut/Load.HC	/Apps/Strut/Load.HC.Z	identical	
+13-Applications/Strut/Run.HC	/Apps/Strut/Run.HC.Z	identical	
+13-Applications/Strut/Strut.HC	/Apps/Strut/Strut.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/TimeClock/Install.HC	/Apps/TimeClock/Install.HC.Z	identical	
+13-Applications/TimeClock/Load.HC	/Apps/TimeClock/Load.HC.Z	identical	
+13-Applications/TimeClock/TimeClk.HC	/Apps/TimeClock/TimeClk.HC.Z	identical	
+13-Applications/Titanium/Load.HC	/Apps/Titanium/Load.HC.Z	identical	
+13-Applications/Titanium/Run.HC	/Apps/Titanium/Run.HC.Z	identical	
+13-Applications/Titanium/Titanium.HC	/Apps/Titanium/Titanium.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 106687 bytes here, 106011 there
+13-Applications/ToTheFront/Install.HC	/Apps/ToTheFront/Install.HC.Z	identical	
+13-Applications/ToTheFront/Load.HC	/Apps/ToTheFront/Load.HC.Z	identical	
+13-Applications/ToTheFront/Run.HC	/Apps/ToTheFront/Run.HC.Z	identical	
+13-Applications/ToTheFront/TTFDraw.HC	/Apps/ToTheFront/TTFDraw.HC.Z	identical	
+13-Applications/ToTheFront/TTFFire.HC	/Apps/ToTheFront/TTFFire.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/ToTheFront/TTFGlbls.HC	/Apps/ToTheFront/TTFGlbls.HC.Z	identical	
+13-Applications/ToTheFront/TTFInit.HC	/Apps/ToTheFront/TTFInit.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 9208 bytes here, 9196 there
+13-Applications/ToTheFront/TTFLib.HC	/Apps/ToTheFront/TTFLib.HC.Z	identical	
+13-Applications/ToTheFront/TTFMove.HC	/Apps/ToTheFront/TTFMove.HC.Z	identical	
+13-Applications/ToTheFront/TTFVis.HC	/Apps/ToTheFront/TTFVis.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/ToTheFront/ToTheFront.HC	/Apps/ToTheFront/ToTheFront.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+13-Applications/Vocabulary/Load.HC	/Apps/Vocabulary/Load.HC.Z	identical	
+13-Applications/Vocabulary/Run.HC	/Apps/Vocabulary/Run.HC.Z	identical	
+13-Applications/Vocabulary/VocabQuiz.HC	/Apps/Vocabulary/VocabQuiz.HC.Z	identical	
+13-Applications/X-Caliber/Load.HC	/Apps/X-Caliber/Load.HC.Z	identical	
+13-Applications/X-Caliber/Run.HC	/Apps/X-Caliber/Run.HC.Z	identical	
+13-Applications/X-Caliber/X-Caliber.HC	/Apps/X-Caliber/X-Caliber.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 37983 bytes here, 37973 there
+13-Applications/X-Caliber/XCCtrls.HC	/Apps/X-Caliber/XCCtrls.HC.Z	identical	
+14-Demo-Programs/AcctExample/HomeKeyPlugIns.HC	/Demo/AcctExample/HomeKeyPlugIns.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/AcctExample/HomeLocalize.HC	/Demo/AcctExample/HomeLocalize.HC.Z	identical	
+14-Demo-Programs/AcctExample/HomeSys.HC	/Demo/AcctExample/HomeSys.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/AcctExample/HomeWrappers.HC	/Demo/AcctExample/HomeWrappers.HC.Z	identical	
+14-Demo-Programs/AcctExample/LightTable.HC	/Demo/Graphics/LightTable.HC.Z	differs	content differs: 15261 bytes here, 1993 there
+14-Demo-Programs/AcctExample/MakeHome.HC	/Demo/AcctExample/MakeHome.HC.Z	identical	
+14-Demo-Programs/AcctExample/Once.HC	/Demo/AcctExample/Once.HC.Z	identical	
+14-Demo-Programs/AcctExample/PersonalMenu.DD	/Demo/AcctExample/PersonalMenu.DD.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 66437 bytes here, 66240 there
+14-Demo-Programs/AcctExample/PersonalNotes.DD	/Demo/AcctExample/PersonalNotes.DD.Z	differs	content differs: 20526 bytes here, 20483 there
+14-Demo-Programs/AcctExample/Registry.HC	/Demo/AcctExample/Registry.HC.Z	differs	content differs: 2172 bytes here, 2172 there
+14-Demo-Programs/Asm/AsmAndC1.HC	/Demo/Asm/AsmAndC1.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Asm/AsmAndC2.HC	/Demo/Asm/AsmAndC2.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Asm/AsmAndC3.HC	/Demo/Asm/AsmAndC3.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Asm/AsmHelloWorld.HC	/Demo/Asm/AsmHelloWorld.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Asm/BuzzFizz.HC	/Demo/Asm/BuzzFizz.HC.Z	identical	
+14-Demo-Programs/Asm/DivByHand.HC	/Demo/Asm/DivByHand.HC.Z	identical	
+14-Demo-Programs/Asm/MulByHand.HC	/Demo/Asm/MulByHand.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Asm/PutDec.HC	/Demo/Asm/PutDec.HC.Z	identical	
+14-Demo-Programs/DolDoc/CallBack.HC	/Demo/DolDoc/CallBack.HC.Z	identical	
+14-Demo-Programs/DolDoc/ClickCallBack.HC	/Demo/DolDoc/ClickCallBack.HC.Z	identical	
+14-Demo-Programs/DolDoc/CursorMove.HC	/Demo/DolDoc/CursorMove.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/DolDoc/Data.HC	/Demo/DolDoc/Data.HC.Z	identical	
+14-Demo-Programs/DolDoc/DefineStr.HC	/Demo/DolDoc/DefineStr.HC.Z	identical	
+14-Demo-Programs/DolDoc/DemoDoc.DD	/Demo/DolDoc/DemoDoc.DD.Z	identical	
+14-Demo-Programs/DolDoc/FileRead.HC	/Demo/DolDoc/FileRead.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/DolDoc/Form.HC	/Demo/DolDoc/Form.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/DolDoc/MenuBttn.HC	/Demo/DolDoc/MenuBttn.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/DolDoc/MenuSprite.HC	/Demo/DolDoc/MenuSprite.HC.Z	identical	
+14-Demo-Programs/DolDoc/NumBible.HC	/Demo/DolDoc/NumBible.HC.Z	identical	
+14-Demo-Programs/DolDoc/TextDemo.HC	/Demo/DolDoc/TextDemo.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/DolDoc/TreeDemo.HC	/Demo/DolDoc/TreeDemo.HC.Z	identical	
+14-Demo-Programs/DolDoc/UnusedDefine.HC	/Demo/DolDoc/UnusedDefine.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Dsk/BlkDevRep.HC	/Demo/Dsk/BlkDevRep.HC.Z	identical	
+14-Demo-Programs/Dsk/DataBase.HC	/Demo/Dsk/DataBase.HC.Z	identical	
+14-Demo-Programs/Dsk/DskRaw.HC	/Demo/Dsk/DskRaw.HC.Z	identical	
+14-Demo-Programs/Dsk/FPrintF.HC	/Demo/Dsk/FPrintF.HC.Z	identical	
+14-Demo-Programs/Dsk/SerializeTree.HC	/Demo/Dsk/SerializeTree.HC.Z	identical	
+14-Demo-Programs/Dsk/UnusedSpaceRep.HC	/Demo/Dsk/UnusedSpaceRep.HC.Z	identical	
+14-Demo-Programs/Games/BattleLines.HC	/Demo/Games/BattleLines.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 8292 bytes here, 8279 there
+14-Demo-Programs/Games/BigGuns.HC	/Demo/Games/BigGuns.HC.Z	identical	
+14-Demo-Programs/Games/BlackDiamond.HC	/Demo/Games/BlackDiamond.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 62047 bytes here, 62044 there
+14-Demo-Programs/Games/BomberGolf.HC	/Demo/Games/BomberGolf.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 18917 bytes here, 18567 there
+14-Demo-Programs/Games/CastleFrankenstein.HC	/Demo/Games/CastleFrankenstein.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 21125 bytes here, 20931 there
+14-Demo-Programs/Games/CharDemo.HC	/Demo/Games/CharDemo.HC.Z	identical	
+14-Demo-Programs/Games/CircleTrace.HC	/Demo/Games/CircleTrace.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Games/Collision.HC	/Demo/Games/Collision.HC.Z	identical	
+14-Demo-Programs/Games/Digits.HC	/Demo/Games/Digits.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Games/DunGen.HC	/Demo/Games/DunGen.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 16785 bytes here, 16763 there
+14-Demo-Programs/Games/ElephantWalk.HC	/Demo/Games/ElephantWalk.HC.Z	identical	
+14-Demo-Programs/Games/FlapBat.HC	/Demo/Games/FlapBat.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 7660 bytes here, 7651 there
+14-Demo-Programs/Games/FlatTops.HC	/Demo/Games/FlatTops.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 25688 bytes here, 25678 there
+14-Demo-Programs/Games/Halogen.HC	/Demo/Games/Halogen.HC.Z	identical	
+14-Demo-Programs/Games/MassSpring.HC	/Demo/Games/MassSpring.HC.Z	identical	
+14-Demo-Programs/Games/Maze.HC	/Demo/Games/Maze.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Games/RainDrops.HC	/Demo/Games/RainDrops.HC.Z	identical	
+14-Demo-Programs/Games/RawHide.HC	/Demo/Games/RawHide.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 26775 bytes here, 26773 there
+14-Demo-Programs/Games/Rocket.HC	/Demo/Games/Rocket.HC.Z	identical	
+14-Demo-Programs/Games/RocketScience.HC	/Demo/Games/RocketScience.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 87822 bytes here, 87821 there
+14-Demo-Programs/Games/Squirt.HC	/Demo/Games/Squirt.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Games/Talons.HC	/Demo/Games/Talons.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 138205 bytes here, 138129 there
+14-Demo-Programs/Games/TheDead.HC	/Demo/Games/TheDead.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 7060 bytes here, 6984 there
+14-Demo-Programs/Games/TicTacToe.HC	/Demo/Games/TicTacToe.HC.Z	identical	
+14-Demo-Programs/Games/TreeCheckers.HC	/Demo/Games/TreeCheckers.HC.Z	identical	
+14-Demo-Programs/Games/Varoom.HC	/Demo/Games/Varoom.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 22316 bytes here, 22215 there
+14-Demo-Programs/Games/Wenceslas.HC	/Demo/Games/Wenceslas.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 64508 bytes here, 64392 there
+14-Demo-Programs/Games/Whap.HC	/Demo/Games/Whap.HC.Z	identical	
+14-Demo-Programs/Games/Zing.HC	/Demo/Games/Zing.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 4676 bytes here, 4672 there
+14-Demo-Programs/Games/ZoneOut.HC	/Demo/Games/ZoneOut.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 111730 bytes here, 111685 there
+14-Demo-Programs/Graphics/3DPoly.HC	/Demo/Graphics/3DPoly.HC.Z	identical	
+14-Demo-Programs/Graphics/BSpline.HC	/Demo/Graphics/BSpline.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Graphics/Balloon.HC	/Demo/Graphics/Balloon.HC.Z	identical	
+14-Demo-Programs/Graphics/Blot.HC	/Demo/Graphics/Blot.HC.Z	identical	
+14-Demo-Programs/Graphics/Bounce.HC	/Demo/Graphics/Bounce.HC.Z	identical	
+14-Demo-Programs/Graphics/Box.HC	/Demo/Graphics/Box.HC.Z	identical	
+14-Demo-Programs/Graphics/Cartesian.HC	/Demo/Graphics/Cartesian.HC.Z	identical	
+14-Demo-Programs/Graphics/CharAnimation.HC	/Demo/Graphics/CharAnimation.HC.Z	identical	
+14-Demo-Programs/Graphics/Collision.HC	/Demo/Graphics/Collision.HC.Z	identical	
+14-Demo-Programs/Graphics/CommonAncestor.HC	/Demo/Graphics/CommonAncestor.HC.Z	identical	
+14-Demo-Programs/Graphics/Doodle.HC	/Demo/Graphics/Doodle.HC.Z	identical	
+14-Demo-Programs/Graphics/EdSprite.HC	/Demo/Graphics/EdSprite.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 6630 bytes here, 6619 there
+14-Demo-Programs/Graphics/Elephant.HC	/Demo/Graphics/Elephant.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 5141 bytes here, 5136 there
+14-Demo-Programs/Graphics/Extents.HC	/Demo/Graphics/Extents.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 1132 bytes here, 1131 there
+14-Demo-Programs/Graphics/FontEd.HC	/Demo/Graphics/FontEd.HC.Z	identical	
+14-Demo-Programs/Graphics/Grid.HC	/Demo/Graphics/Grid.HC.Z	identical	
+14-Demo-Programs/Graphics/Hanoi.HC	/Demo/Graphics/Hanoi.HC.Z	identical	
+14-Demo-Programs/Graphics/Lattice.HC	/Demo/Graphics/Lattice.HC.Z	identical	
+14-Demo-Programs/Graphics/Life.HC	/Demo/Graphics/Life.HC.Z	identical	
+14-Demo-Programs/Graphics/LightTable.HC	/Demo/Graphics/LightTable.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 15261 bytes here, 15260 there
+14-Demo-Programs/Graphics/Lines.HC	/Demo/Graphics/Lines.HC.Z	identical	
+14-Demo-Programs/Graphics/LowPassFilter.HC	/Demo/Graphics/LowPassFilter.HC.Z	identical	
+14-Demo-Programs/Graphics/MathAudioDemo.HC	/Demo/Graphics/MathAudioDemo.HC.Z	identical	
+14-Demo-Programs/Graphics/MouseDemo.HC	/Demo/Graphics/MouseDemo.HC.Z	identical	
+14-Demo-Programs/Graphics/NetOfDots.HC	/Demo/Graphics/NetOfDots.HC.Z	identical	
+14-Demo-Programs/Graphics/Palette.HC	/Demo/Graphics/Palette.HC.Z	identical	
+14-Demo-Programs/Graphics/PanText.HC	/Demo/Graphics/PanText.HC.Z	identical	
+14-Demo-Programs/Graphics/Pick.HC	/Demo/Graphics/Pick.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 2383 bytes here, 2376 there
+14-Demo-Programs/Graphics/Pick3D.HC	/Demo/Graphics/Pick3D.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 6564 bytes here, 6556 there
+14-Demo-Programs/Graphics/PoleZeros.HC	/Demo/Graphics/PoleZeros.HC.Z	identical	
+14-Demo-Programs/Graphics/PredatorPrey.HC	/Demo/Graphics/PredatorPrey.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Graphics/RotateTank.HC	/Demo/Graphics/RotateTank.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 2871 bytes here, 2842 there
+14-Demo-Programs/Graphics/ScrnCapture.HC	/Demo/Graphics/ScrnCapture.HC.Z	identical	
+14-Demo-Programs/Graphics/ScrollBars.HC	/Demo/Graphics/ScrollBars.HC.Z	identical	
+14-Demo-Programs/Graphics/Shading.HC	/Demo/Graphics/Shading.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Graphics/Shadow.HC	/Demo/Graphics/Shadow.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 2301 bytes here, 2296 there
+14-Demo-Programs/Graphics/Slider.HC	/Demo/Graphics/Slider.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Graphics/Speedline.HC	/Demo/Graphics/Speedline.HC.Z	identical	
+14-Demo-Programs/Graphics/SpritePlot.HC	/Demo/Graphics/SpritePlot.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 1465 bytes here, 1464 there
+14-Demo-Programs/Graphics/SpritePlot3D.HC	/Demo/Graphics/SpritePlot3D.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 884 bytes here, 881 there
+14-Demo-Programs/Graphics/SpritePut.HC	/Demo/Graphics/SpritePut.HC.Z	identical	
+14-Demo-Programs/Graphics/SpritePutExt.HC	/Demo/Graphics/SpritePutExt.HC.Z	identical	
+14-Demo-Programs/Graphics/SpriteRaw.HC	/Demo/Graphics/SpriteRaw.HC.Z	identical	
+14-Demo-Programs/Graphics/SpriteText.HC	/Demo/Graphics/SpriteText.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 961 bytes here, 958 there
+14-Demo-Programs/Graphics/SunMoon.HC	/Demo/Graphics/SunMoon.HC.Z	identical	
+14-Demo-Programs/Graphics/Symmetry.HC	/Demo/Graphics/Symmetry.HC.Z	identical	
+14-Demo-Programs/Graphics/Transform.HC	/Demo/Graphics/Transform.HC.Z	identical	
+14-Demo-Programs/Graphics/WallPaperCtrl.HC	/Demo/Graphics/WallPaperCtrl.HC.Z	identical	
+14-Demo-Programs/Graphics/WallPaperFish.HC	/Demo/Graphics/WallPaperFish.HC.Z	differs	same text; the binary part after the text's 0 byte (sprites) differs: 6512 bytes here, 6511 there
+14-Demo-Programs/Graphics/WinZBuf.HC	/Demo/Graphics/WinZBuf.HC.Z	identical	
+14-Demo-Programs/Lectures/64BitAsmQuiz.DD	/Demo/Lectures/64BitAsmQuiz.DD.Z	identical	
+14-Demo-Programs/Lectures/AndNotMod.HC	/Demo/Lectures/AndNotMod.HC.Z	identical	
+14-Demo-Programs/Lectures/FixedPoint.HC	/Demo/Lectures/FixedPoint.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Lectures/FixedPointAdvanced.HC	/Demo/Lectures/FixedPointAdvanced.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Lectures/GraphicsCPULoad.HC	/Demo/Lectures/GraphicsCPULoad.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Lectures/InterruptDemo.HC	/Demo/Lectures/InterruptDemo.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Lectures/MiniCompiler.HC	/Demo/Lectures/MiniCompiler.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Lectures/MiniGrLib.HC	/Demo/Lectures/MiniGrLib.HC.Z	identical	
+14-Demo-Programs/Lectures/NegDisp.HC	/Demo/Lectures/NegDisp.HC.Z	identical	
+14-Demo-Programs/Lectures/Optimization.HC	/Demo/Lectures/Optimization.HC.Z	identical	
+14-Demo-Programs/Lectures/PCIInterrupts.HC	/Demo/Lectures/PCIInterrupts.HC.Z	identical	
+14-Demo-Programs/Lectures/Ring3.HC	/Demo/Lectures/Ring3.HC.Z	identical	
+14-Demo-Programs/Lectures/ScrnMemory.HC	/Demo/Lectures/ScrnMemory.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/MultiCore/Interrupts.HC	/Demo/MultiCore/Interrupts.HC.Z	identical	
+14-Demo-Programs/MultiCore/LoadTest.HC	/Demo/MultiCore/LoadTest.HC.Z	identical	
+14-Demo-Programs/MultiCore/Lock.HC	/Demo/MultiCore/Lock.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/MultiCore/MPAdd.HC	/Demo/MultiCore/MPAdd.HC.Z	identical	
+14-Demo-Programs/MultiCore/MPPrint.HC	/Demo/MultiCore/MPPrint.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/MultiCore/MPRadix.HC	/Demo/MultiCore/MPRadix.HC.Z	identical	
+14-Demo-Programs/MultiCore/Palindrome.HC	/Demo/MultiCore/Palindrome.HC.Z	identical	
+14-Demo-Programs/MultiCore/Primes.HC	/Demo/MultiCore/Primes.HC.Z	identical	
+14-Demo-Programs/RevFileDemo/DemoPoemBwd.DD	/Demo/RevFileDemo/DemoPoemBwd.DD.Z	identical	
+14-Demo-Programs/RevFileDemo/Rev.HC	/Demo/RevFileDemo/Rev.HC.Z	identical	
+14-Demo-Programs/RootFiles/Carry.HC	/Demo/Carry.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/RootFiles/ClassMeta.HC	/Demo/ClassMeta.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/RootFiles/CompileDemo.HC	/Demo/CompileDemo.HC.Z	identical	
+14-Demo-Programs/RootFiles/DateTime.HC	/Demo/DateTime.HC.Z	identical	
+14-Demo-Programs/RootFiles/DbgDemo.HC	/Demo/DbgDemo.HC.Z	identical	
+14-Demo-Programs/RootFiles/Define.HC	/Demo/Define.HC.Z	identical	
+14-Demo-Programs/RootFiles/Directives.HC	/Demo/Directives.HC.Z	identical	
+14-Demo-Programs/RootFiles/Exceptions.HC	/Demo/Exceptions.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/RootFiles/ExtChars.HC	/Demo/ExtChars.HC.Z	identical	
+14-Demo-Programs/RootFiles/GlblVars.HC	/Demo/GlblVars.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/RootFiles/KeyBitMap.HC	/Demo/KeyBitMap.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/RootFiles/LastClass.HC	/Demo/LastClass.HC.Z	identical	
+14-Demo-Programs/RootFiles/MagicPairs.HC	/Demo/MagicPairs.HC.Z	identical	
+14-Demo-Programs/RootFiles/MemDemo.HC	/Demo/MemDemo.HC.Z	identical	
+14-Demo-Programs/RootFiles/MsgLoop.HC	/Demo/MsgLoop.HC.Z	identical	
+14-Demo-Programs/RootFiles/NullCase.HC	/Demo/NullCase.HC.Z	identical	
+14-Demo-Programs/RootFiles/OnceDemo.HC	/Demo/OnceDemo.HC.Z	identical	
+14-Demo-Programs/RootFiles/ParenWarn.HC	/Demo/ParenWarn.HC.Z	identical	
+14-Demo-Programs/RootFiles/PhoneNumWords.HC	/Demo/PhoneNumWords.HC.Z	identical	
+14-Demo-Programs/RootFiles/Print.HC	/Demo/Print.HC.Z	identical	
+14-Demo-Programs/RootFiles/Progress.HC	/Demo/Progress.HC.Z	identical	
+14-Demo-Programs/RootFiles/Prompt.HC	/Demo/Prompt.HC.Z	identical	
+14-Demo-Programs/RootFiles/PullDownMenu.HC	/Demo/PullDownMenu.HC.Z	identical	
+14-Demo-Programs/RootFiles/RadixSort.HC	/Demo/RadixSort.HC.Z	identical	
+14-Demo-Programs/RootFiles/RandDemo.HC	/Demo/RandDemo.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/RootFiles/RegistryDemo.HC	/Demo/RegistryDemo.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/RootFiles/ScrnCodes.HC	/Demo/ScrnCodes.HC.Z	identical	
+14-Demo-Programs/RootFiles/Spy.HC	/Demo/Spy.HC.Z	identical	
+14-Demo-Programs/RootFiles/StkGrow.HC	/Demo/StkGrow.HC.Z	identical	
+14-Demo-Programs/RootFiles/SubIntAccess.HC	/Demo/SubIntAccess.HC.Z	identical	
+14-Demo-Programs/RootFiles/SubSwitch.HC	/Demo/SubSwitch.HC.Z	identical	
+14-Demo-Programs/RootFiles/SuggestSpelling.HC	/Demo/SuggestSpelling.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/RootFiles/TimeIns.HC	/Demo/TimeIns.HC.Z	identical	
+14-Demo-Programs/RootFiles/WordSearch.HC	/Demo/WordSearch.HC.Z	identical	
+14-Demo-Programs/Snd/ASCIIOrgan.HC	/Demo/Snd/ASCIIOrgan.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Snd/MorseCode.HC	/Demo/Snd/MorseCode.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Snd/OhGreat.HC	/Demo/Snd/OhGreat.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/Snd/WaterFowl.HC	/Demo/Snd/WaterFowl.HC.Z	identical	
+14-Demo-Programs/SortFileDemo/F64FileGen.HC	/Demo/SortFileDemo/F64FileGen.HC.Z	identical	
+14-Demo-Programs/SortFileDemo/F64FileSort.HC	/Demo/SortFileDemo/F64FileSort.HC.Z	identical	
+14-Demo-Programs/Templates/Game1.HC	/Demo/Templates/Game1.HC.Z	identical	
+14-Demo-Programs/Templates/InEdUtil.IN	/Demo/Templates/InEdUtil.IN.Z	identical	
+14-Demo-Programs/Templates/Lex1.HC	/Demo/Templates/Lex1.HC.Z	identical	
+14-Demo-Programs/Templates/MultiCore1.HC	/Demo/Templates/MultiCore1.HC.Z	identical	
+14-Demo-Programs/Templates/ODE1.HC	/Demo/Templates/ODE1.HC.Z	identical	
+14-Demo-Programs/Templates/Registry1.HC	/Demo/Templates/Registry1.HC.Z	identical	
+14-Demo-Programs/Templates/Util1.HC	/Demo/Templates/Util1.HC.Z	identical	
+14-Demo-Programs/Templates/Util2.HC	/Demo/Templates/Util2.HC.Z	identical	
+14-Demo-Programs/ToHtmlToTXT/DemoInPage.DD	/Demo/ToHtmlToTXTDemo/DemoInPage.DD.Z	identical	
+14-Demo-Programs/ToHtmlToTXT/HtmlGen.HC	/Demo/ToHtmlToTXTDemo/HtmlGen.HC.Z	identical	
+14-Demo-Programs/ToHtmlToTXT/TXTGen.HC	/Demo/ToHtmlToTXTDemo/TXTGen.HC.Z	identical	
+14-Demo-Programs/ToHtmlToTXT/ToHtml.HC	/Demo/ToHtmlToTXTDemo/ToHtml.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/WebLog/WebLogRep.HC	/Demo/WebLogDemo/WebLogRep.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
+14-Demo-Programs/WebLog/WebLogScramble.HC	/Demo/WebLogDemo/WebLogScramble.HC.Z	differs	T: has byte 0x1F (CH_SHIFT_SPACE) where the mirror has a space
