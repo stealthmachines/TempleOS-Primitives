@@ -103,7 +103,60 @@ The mirror's 2020 commits repaired `Compiler.BIN`, which its extractor had cut
 short, and did not touch the kernel. Its kernel is the one from Terry Davis's
 nightly of 2017-11-21.
 
-## 3. Not checked
+## 3. How much each published copy lost
+
+Each figure below was counted again from the bytes, not taken from any summary. The
+reference is the 652 files on this disc. The earlier mirror is the 514 files on this
+repository's previous `main` (now the branch `spare-parts`), read from git as
+committed, with no line-end conversion.
+
+| | this disc (`T/`) | cia-foundation/TempleOS | earlier mirror (`spare-parts`) |
+|---|---|---|---|
+| files | 652 | 686 | 514 |
+| identical to the disc | 652 (100%) | 20 of 652 (3.07%) | 329 of 514 (64.01%) |
+| exactly `TOSZ -ascii` of the disc's file | — | 627 (96.17%), CRLF line ends | 162 (31.52%), LF line ends |
+| of those, binary part changed | — | 45 (6.90% of 652) | 38 (7.39% of 514) |
+| other differences | — | 4 (0.61%) | 7 (1.36%) |
+| on the disc but missing | — | 1 (0.15%) | 168 of 652 (25.77%) |
+| not on the disc | — | 35 (5.37% of 652) | 16 (3.11% of 514) |
+
+Every file present in either copy is accounted for:
+
+- **Most of the difference is Terry Davis's own tool.** `TOSZ -ascii` deletes every
+  0x05 byte (DolDoc's cursor mark) and turns every 0x1F (a space that does not break a
+  line) into a plain space. The 329 files the earlier mirror has identical are
+  simply files with neither byte in them, which the conversion leaves alone. Both
+  mirrors come from the same conversion. Neither is more faithful than the other on
+  the files they share.
+- **The conversion cannot be undone.** The deleted 0x05 bytes are gone, and a
+  converted 0x1F can no longer be told from a real space. For reading the source this
+  does not matter, because the text is the same.
+- **Where it does matter is binary data stored after a file's text.** The conversion
+  also rewrote the bytes after the text's 0 byte in 45 files of cia-foundation:
+  - 36 `.HC` and 4 `.DD` files with sprites, damaged;
+  - one `.GR` picture;
+  - the two autocomplete dictionaries;
+  - the two symbol maps.
+
+  The earlier mirror has 38 such files. Those copies cannot draw their pictures as
+  TempleOS would.
+- **cia-foundation's 4 other differences** are the kernel and compiler binaries
+  (section 2) and two later edits by Terry Davis. **The earlier mirror's 7** are:
+  - the kernel binary of the earlier build;
+  - three Linux tool files (`TOSZ`, `TOSZ.CPP`, `make_tosz`) in an older version;
+  - `LightTable.HC`, filed under a name that belongs to a different file;
+  - the same two later edits.
+- **Missing files.** cia-foundation lacks only the letter of 7 December 2017, so it
+  is 651 of 652 by name (99.85%). It stops at the nightly of 21 November 2017. The
+  earlier mirror covers 484 distinct files of the disc, because some files appear
+  under two folders and 16 of its names are not on the disc.
+
+So the published source is Terry Davis's, changed in transit by his own converter.
+It is incomplete by the last three weeks, and carries a few leftovers. Nobody's hand
+can be seen in it. To read his code either mirror will do. To build, run or draw
+TempleOS exactly, only the disc's bytes (`T/`) will do.
+
+## 4. Not checked
 
 - **LoseThos** (`LTCD.ISO`, sha256 `5801b3d9…`), the name TempleOS had before 2013.
   The mirror has nothing from that time to compare it with. Its files use the same

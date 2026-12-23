@@ -31,7 +31,7 @@ down what it says.
 | `VERIFY/Print.HC.expected` | the output of the disc's own `T:/Demo/Print.HC` |
 | `VERIFY/mirror_comparison.tsv` | this disc against the GitHub mirror files on this repository's earlier `main` |
 | `VERIFY/cia_foundation_comparison.tsv` | this disc against `github.com/cia-foundation/TempleOS`, every file |
-| `SPEC/06-TAMPER-CHECK.md` | the search for back doors: the mirror, four other discs, and the compiled kernel and compiler symbol by symbol |
+| `SPEC/06-TAMPER-CHECK.md` | the search for back doors: the mirror, four other discs, and the compiled kernel and compiler symbol by symbol; and how much each published copy lost |
 | `VERIFY/other_discs.tsv` | the other TempleOS discs checked, and what was found |
 | `VERIFY/binary_comparison.txt` | the symbol-by-symbol comparison of the kernel and compiler binaries |
 
@@ -101,9 +101,9 @@ nightly of 2017-11-21, plus three commits of 2020 by the importer. Its branch
 - **627 files: Terry Davis's own converter.** The mirror was made with `TOSZ`, Terry
   Davis's Linux tool, which is on this disc (`T:/Downloads/Linux/TOSZ.CPP`). Its
   `-ascii` option turns byte 0x1F into a space and deletes byte 0x05 (DolDoc's cursor
-  mark). Applied to text that is harmless. Applied to the sprites stored after a
-  DolDoc file's text, it damages them, which is why 46 files have broken sprite data
-  in the mirror. Applying the same conversion to this disc's file gives the mirror's
+  mark). Applied to text that is harmless. Applied to the binary data stored after
+  a file's text it is not: 45 files have it damaged in the mirror, 40 of them with
+  sprites (`SPEC/06-TAMPER-CHECK.md`, section 3). Applying the same conversion to this disc's file gives the mirror's
   file exactly, in every one of the 627.
 - **2 files: later edits by Terry Davis.** This disc is about three weeks newer than
   the mirror's last nightly. One line was added to his personal to-do notes
