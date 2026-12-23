@@ -31,6 +31,9 @@ down what it says.
 | `VERIFY/Print.HC.expected` | the output of the disc's own `T:/Demo/Print.HC` |
 | `VERIFY/mirror_comparison.tsv` | this disc against the GitHub mirror files on this repository's earlier `main` |
 | `VERIFY/cia_foundation_comparison.tsv` | this disc against `github.com/cia-foundation/TempleOS`, every file |
+| `SPEC/06-TAMPER-CHECK.md` | the search for back doors: the mirror, four other discs, and the compiled kernel and compiler symbol by symbol |
+| `VERIFY/other_discs.tsv` | the other TempleOS discs checked, and what was found |
+| `VERIFY/binary_comparison.txt` | the symbol-by-symbol comparison of the kernel and compiler binaries |
 
 `T:` is the name TempleOS gives its own disc, and paths here use it.
 
@@ -108,16 +111,17 @@ nightly of 2017-11-21, plus three commits of 2020 by the importer. Its branch
   (`Demo/AcctExample/Registry.HC`).
 - **2 files: the compiled kernel and compiler.** `0000Kernel.BIN.C` and
   `Compiler/Compiler.BIN` are the same length as the disc's, from a build 22 days
-  earlier (the kernel's header holds the build date). Apart from that date, every one
-  of the differing bytes (61 in the kernel, 21 in the compiler) lies in the 1 to 7
-  filler bytes just before the first instruction of a function, where the compiler
-  pads functions to an 8-byte boundary. No instruction differs. The mirror's
+  earlier (the kernel's header holds the build date). Every symbol, every absolute
+  address and every call and jump was matched one by one, and none differs. The
+  differing bytes are the build date and filler: bytes after a return or after a
+  string, before the next function, that the compiler never wrote and that nothing
+  in either build points to. `SPEC/06-TAMPER-CHECK.md` shows how. The mirror's
   `Compiler.BIN` was also truncated by its own extractor until a fix in February 2020.
 - **35 files** are left from older nightlies; the importer's 2020 commit that
   removed files missing from the final snapshot did not remove them all.
 
-What this does not cover: the mirror's older commits, and any disc other than the two
-read here. And it shows only that the mirror matches this disc. That this disc is
+Four other copies of TempleOS were checked the same way; see
+`SPEC/06-TAMPER-CHECK.md`. What this does not cover: the mirror's older commits. And it shows only that the mirror matches this disc. That this disc is
 Terry Davis's own rests on where it came from; its sha256 is given above so that it
 can be compared with any other copy.
 

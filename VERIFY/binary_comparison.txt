@@ -1,0 +1,107 @@
+== hdgl-v14 kernel vs mirror f75b59f | A 189536 bytes, 929 symbols | B 189520 bytes, 929 symbols
+   imports/heaps differ []
+   exports only in A ['TimeStampFreqCal']
+   exports only in B ['TimeCal']
+   exports at a different place []
+   pointers/branches that lead somewhere else: [('KMain', 353, 'points elsewhere', ('rel', 'TimeStampFreqCal', 0), ('rel', 'TimeCal', 0)), ('KMain', 711, 'points elsewhere', ('rel', 'TimeStampFreqCal', 0), ('rel', 'TimeCal', 0))]
+   symbols whose length differs: []
+   differing byte runs: {'build date -- nothing points here': 1, 'filler before an 8-aligned function start -- nothing points here': 11, 'filler after a 0-terminated name or string -- nothing points here': 52, 'filler between a return and the next function -- nothing points here': 8}
+   TimeStampFreqCal (this build) against TimeCal (mirror): identical code
+== hdgl-v14 compiler vs mirror c26482b | A 193792 bytes, 287 symbols | B 193792 bytes, 287 symbols
+   imports/heaps differ []
+   exports only in A []
+   exports only in B []
+   exports at a different place []
+   pointers/branches that lead somewhere else: []
+   symbols whose length differs: []
+   differing byte runs: {'OTHER -- nothing points here': 5, 'filler after a 0-terminated name or string -- nothing points here': 32, 'filler before an 8-aligned function start -- nothing points here': 4, 'filler between a return and the next function -- nothing points here': 1, 'filler after a table, before the next function (changes from nightly to nightly) -- nothing points here': 2}
+      ('internal_types_table', '0x711', b'\x00SS\x00\x00\x02\x00I0\x00\x00\xc3\x00\x00\x00\x03\x00U0i\x00SS\x00\x00', b'\x00SS\x00\x00\x02\x00I0\x00\x00\xc3nt\x00\x03\x00U0i\x00SS\x00\x00')
+      ('internal_types_table', '0x725', b'\x00SS\x00\x00\x03\x00U0\x00\x00\xc3\x00\x00\x00\x04\x01I8i\x00SS\x00\x00', b'\x00SS\x00\x00\x03\x00U0\x00\x00\xc3nt\x00\x04\x01I8i\x00SS\x00\x00')
+      ('internal_types_table', '0x739', b'\x00SS\x00\x00\x04\x01I8\x00\x00\xc3\x00\x00\x00\x04\x01Bool\x00S\x00\x00', b'\x00SS\x00\x00\x04\x01I8\x00\x00\xc3nt\x00\x04\x01Bool\x00S\x00\x00')
+      ('ICModr2', '0x1e931', b'/E\x86[\x0b\x0b\x0b\x0b\x00\x00\x05\x05\xd1\x0b\x01\x00\x00\x00UH\x8b\xecH\x83\xec', b'/E\x86[\x0b\x0b\x0b\x0b\x00\x00\x05\x05\r\r\x01\x00\x00\x00UH\x8b\xecH\x83\xec')
+      ('OptPass789A', '0x2bbba', b"\x03\x02\x03\x02\x03\x02\x00\x00'\x00\xd5\x01it wi\x14\xd1\x03\x00\x00\x00\x01\xb7\x02\x00\xfb", b"\x03\x02\x03\x02\x03\x02\x00\x00'\x00\xd5\x01ave a\x14\xd1\x03\x00\x00\x00\x01\xb7\x02\x00\xfb")
+== main disc kernel vs mirror c26482b | A 189760 bytes, 930 symbols | B 189760 bytes, 930 symbols
+   imports/heaps differ []
+   exports only in A []
+   exports only in B []
+   exports at a different place []
+   pointers/branches that lead somewhere else: []
+   symbols whose length differs: []
+   differing byte runs: {'build date -- nothing points here': 1, 'filler after a 0-terminated name or string -- nothing points here': 26, 'filler between a return and the next function -- nothing points here': 3, 'OTHER -- nothing points here': 1, 'filler before an 8-aligned function start -- nothing points here': 2}
+      ('BlkDevNextFreeSlot', '0x1d69f', b'_^\xc9\xc2\x10\x00\x18\x00\x18\x07\x18\r\x00\x00\x00UH\x8b\xecVH\x8bu\x10V\xe8', b'_^\xc9\xc2\x10\x00\x18\x00\x18\x07\x18\r\x10\xe7\xffUH\x8b\xecVH\x8bu\x10V\xe8')
+== main disc compiler vs mirror c26482b | A 193792 bytes, 287 symbols | B 193792 bytes, 287 symbols
+   imports/heaps differ []
+   exports only in A []
+   exports only in B []
+   exports at a different place []
+   pointers/branches that lead somewhere else: []
+   symbols whose length differs: []
+   differing byte runs: {'filler before an 8-aligned function start -- nothing points here': 2, 'filler after a 0-terminated name or string -- nothing points here': 6, 'filler between a return and the next function -- nothing points here': 1, 'filler after a table, before the next function (changes from nightly to nightly) -- nothing points here': 2}
+
+# The filler slots that remained, in every build of the mirror's history that contains them (5 bytes shown after the given context)
+## Compiler/Compiler.BIN after b'\x00SS\x00\x00\x02\x00I0\x00\x00\xc3'
+    0000000300 21 builds: hdgl-v14 disc, 9318165 2017-10-10, 3b252c6 2017-06-21, b84bbff 2016-09-29
+    6e74000300 10 builds: main disc, c26482b 2020-02-24, e1fbc53 2020-02-24, 07a766f 2017-11-20
+    6c00000300 26 builds: bbd014d 2017-03-22, 2c532ea 2017-03-18, 4b32f05 2017-01-26, aa53888 2017-02-02
+    6c00690300 1 builds: c3432b0 2017-03-21
+    6c00f00300 1 builds: a3b8996 2017-03-20
+    6564000300 5 builds: 201bc8a 2017-03-17, a11f587 2017-03-16, 66b9e31 2017-03-15, 6028804 2017-03-14
+    7374000300 4 builds: 320c7ee 2017-01-19, f6eacf7 2017-01-11, 0315c18 2017-01-25, 2b13eca 2017-01-25
+    0064000300 1 builds: 93ca216 2016-09-19
+    6e67000300 1 builds: 9206246 2016-08-08
+    7800000300 1 builds: f75b59f 2017-06-17
+    0073000300 2 builds: cfe353a 2017-01-24, e0f8448 2017-01-22
+    0067000300 1 builds: 56407a4 2017-01-24
+    002e000300 1 builds: cbe6651 2017-01-24
+    0072000300 2 builds: 85b4929 2017-01-23, 0df0b26 2017-01-23
+## Compiler/Compiler.BIN after b'\x00SS\x00\x00\x03\x00U0\x00\x00\xc3'
+    0000000401 21 builds: hdgl-v14 disc, 9318165 2017-10-10, 3b252c6 2017-06-21, b84bbff 2016-09-29
+    6e74000401 10 builds: main disc, c26482b 2020-02-24, e1fbc53 2020-02-24, 07a766f 2017-11-20
+    6c00000401 26 builds: bbd014d 2017-03-22, 2c532ea 2017-03-18, 4b32f05 2017-01-26, aa53888 2017-02-02
+    6c00690401 1 builds: c3432b0 2017-03-21
+    6c00f00401 1 builds: a3b8996 2017-03-20
+    6564000401 5 builds: 201bc8a 2017-03-17, a11f587 2017-03-16, 66b9e31 2017-03-15, 6028804 2017-03-14
+    7374000401 3 builds: 320c7ee 2017-01-19, 0315c18 2017-01-25, 2b13eca 2017-01-25
+    0064000401 1 builds: 93ca216 2016-09-19
+    6e67000401 1 builds: 9206246 2016-08-08
+    7800000401 1 builds: f75b59f 2017-06-17
+    0073000401 2 builds: cfe353a 2017-01-24, e0f8448 2017-01-22
+    0067000401 1 builds: 56407a4 2017-01-24
+    002e000401 1 builds: cbe6651 2017-01-24
+    0072000401 2 builds: 85b4929 2017-01-23, 0df0b26 2017-01-23
+## Compiler/Compiler.BIN after b'\x00SS\x00\x00\x04\x01I8\x00\x00\xc3'
+    0000000401 21 builds: hdgl-v14 disc, 9318165 2017-10-10, 3b252c6 2017-06-21, b84bbff 2016-09-29
+    6e74000401 10 builds: main disc, c26482b 2020-02-24, e1fbc53 2020-02-24, 07a766f 2017-11-20
+    6c00000401 26 builds: bbd014d 2017-03-22, 2c532ea 2017-03-18, 4b32f05 2017-01-26, aa53888 2017-02-02
+    6c00690401 1 builds: c3432b0 2017-03-21
+    6c00f00401 1 builds: a3b8996 2017-03-20
+    6564000401 5 builds: 201bc8a 2017-03-17, a11f587 2017-03-16, 66b9e31 2017-03-15, 6028804 2017-03-14
+    7374000401 3 builds: 320c7ee 2017-01-19, 0315c18 2017-01-25, 2b13eca 2017-01-25
+    0064000401 1 builds: 93ca216 2016-09-19
+    6e67000401 1 builds: 9206246 2016-08-08
+    7800000401 1 builds: f75b59f 2017-06-17
+    0073000401 2 builds: cfe353a 2017-01-24, e0f8448 2017-01-22
+    0067000401 1 builds: 56407a4 2017-01-24
+    002e000401 1 builds: cbe6651 2017-01-24
+    0072000401 2 builds: 85b4929 2017-01-23, 0df0b26 2017-01-23
+## Compiler/Compiler.BIN after b'/E\x86[\x0b\x0b\x0b\x0b\x00\x00\x05\x05'
+    d10b010000 1 builds: hdgl-v14 disc
+    0d0d010000 2 builds: main disc, c26482b 2020-02-24
+## Compiler/Compiler.BIN after b"\x03\x02\x03\x02\x03\x02\x00\x00'\x00\xd5\x01"
+    6974207769 3 builds: hdgl-v14 disc, da84afb 2017-06-19, f75b59f 2017-06-17
+    6176652061 11 builds: main disc, c26482b 2020-02-24, e1fbc53 2020-02-24, 07a766f 2017-11-20
+    6a31206973 27 builds: bbd014d 2017-03-22, c3432b0 2017-03-21, a3b8996 2017-03-20, 2c532ea 2017-03-18
+    730a363138 32 builds: 4b32f05 2017-01-26, 320c7ee 2017-01-19, b97fa7c 2017-01-31, 2e67137 2017-01-31
+    61207414d6 1 builds: 122df63 2016-11-21
+    65736514d6 1 builds: b84bbff 2016-09-29
+    77617314d6 1 builds: 93ca216 2016-09-19
+    61726b14d4 1 builds: 9206246 2016-08-08
+    1e618214da 1 builds: c5954d3 2016-07-07
+    524c2d14da 1 builds: 353eac0 2016-07-04
+    ffffff14d8 1 builds: 2d56cda 2016-06-25
+## 0000Boot/0000Kernel.BIN.C after b'_^\xc9\xc2\x10\x00\x18\x00\x18\x07\x18\r'
+    0000005548 74 builds: hdgl-v14 disc, main disc, 07a766f 2017-11-20, 940c73d 2017-11-19
+    10e7ff5548 1 builds: c26482b 2020-02-24
+    00f3f15548 1 builds: 9318165 2017-10-10
+    426c6b5548 1 builds: c3432b0 2017-03-21
+    f300005548 1 builds: 30b2426 2017-01-28

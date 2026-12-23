@@ -1,0 +1,5 @@
+# disc	size	sha256	what it is	result
+TempleOS.ISO (this repository's ISO/)	17350656	5d0fc944e5d89c155c0fc17c148646715bc1db6fa5750c0b913772cfec19ba26	TempleOS V5.03, a nightly about three weeks after the mirror's last	the reference; see cia_foundation_comparison.tsv
+TempleOSCDV5.03.ISO	17817600	a7e2a4d940852b9680fa71ff11faf66daccd5db11741110ae43d54f72a245fdf	TempleOS V5.03 release of 2017-03-14, ISO9660 layout	all 664 files identical to the mirror's import of that release (commit 6028804)
+TempleOS.ISO (hdgl-v14 complete)	17532928	958a6ab2b6110c9bb9f0cf0fc25c882ba36d3790c63e12c5376b3b7fe0df2862	TempleOS V5.03 nightly of mid-2017, not imported by the mirror	640 files match a mirror version; 13 do not: text changes are Terry Davis's screen-recording and frame-rate work; kernel and compiler compared symbol by symbol, see binary_comparison.txt
+LTCD.ISO	6068224	5801b3d994d28045c94cb60b0dc24341d95fee276a791d2c915e8e6ed8e07e17	LoseThos, the earlier name of TempleOS; 695 files	not checked: the mirror has nothing from that era; its .Z kinds are numbered one lower (1 = 7-bit, 2 = 8-bit)
