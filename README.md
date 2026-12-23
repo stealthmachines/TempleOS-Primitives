@@ -31,6 +31,7 @@ down what it says.
 | `VERIFY/Print.HC.expected` | the output of the disc's own `T:/Demo/Print.HC` |
 | `VERIFY/mirror_comparison.tsv` | this disc against the GitHub mirror files on this repository's earlier `main` |
 | `VERIFY/cia_foundation_comparison.tsv` | this disc against `github.com/cia-foundation/TempleOS`, every file |
+| `SPEC/07-WHAT-THIS-ADDS.md` | what this repository adds, in plain words, and the letter of 7 December 2017 |
 | `SPEC/06-TAMPER-CHECK.md` | the search for back doors: the mirror, four other discs, and the compiled kernel and compiler symbol by symbol; and how much each published copy lost |
 | `VERIFY/other_discs.tsv` | the other TempleOS discs checked, and what was found |
 | `VERIFY/binary_comparison.txt` | the symbol-by-symbol comparison of the kernel and compiler binaries |
@@ -136,6 +137,56 @@ repository, because the specification and the data are enough to check any reade
 What has not been done yet: the 2,800 `Print()` rows were produced by rfOS's
 formatter and its host twin, which agree on every row, but have not been run through
 TempleOS itself (`SPEC/04-VERIFICATION.md`).
+
+## The letter the mirror left out
+
+The one file on this disc that cia-foundation/TempleOS does not have is a letter Terry
+Davis wrote on 7 December 2017, two weeks after the mirror's last nightly. It is the
+only file in `/Downloads/TemplarLetters`:
+`T/Downloads/TemplarLetters/TSheikhs/171207SerialPort.DD.Z`, expanded in `T-expanded/`.
+In TempleOS: `Ed("::/Downloads/TemplarLetters/TSheikhs/171207SerialPort.DD");`.
+Its text, as he wrote it (his spelling kept; the file's own spacing bytes shown as
+spaces):
+
+> Letter from St.Terry to T.Sheikhs 171207
+>
+> Sorry I didn't thank you for your serial port web browser
+>
+> I had dreams of commanding Intel and the nation
+>
+> looks like I gotta live in the real world
+>
+> Perhaps, I can pull-off being king of AZ/NV
+>
+> and get a lowbandwith network going in a meaningful way
+>
+> the serial port link out of templeos didn't thrill me
+>
+> kinda seemed frankenstein but looks like
+>
+> we gotta live in the real world and I guess the future
+>
+> is running templeos in vmware in linux
+>
+> running the serial port out
+>
+> hopefully i can get a bridge built into a cell
+>
+> phone.  motorola is local xompany
+>
+> maybe ge a bridge o cb radio
+>
+> I have fond memories of the C64 era and bullitin boards
+>
+> you know it is rich for my soul
+>
+> yes i picture templeos files being echanged
+>
+> on this new low bandwidth alternate to the
+>
+> internet, see if I can get it going
+
+`SPEC/07-WHAT-THIS-ADDS.md` says, in plain words, what this repository adds.
 
 ## rfOS
 
